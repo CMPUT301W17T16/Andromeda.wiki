@@ -5,43 +5,13 @@ Sample code taken from our TA’s project. It will look this screenshot when we 
 
 IMPORTANT NOTE: Their user cases had a different categories than the ones that Ken Wong expects.
 ------------------------------------------------Sample------------------------------------------------------------------
-
-
 #Inventory
-
-#### US01.01.01: As an owner, I want to remove, edit, or add an item to my inventory that I want to share. It will have a name, quantity, quality, category, if I want to share it with others, and comments. | US01.06.01 As an owner, I want the category for an item to be one of 10 relevant categories for Vehicles.
-##### Use Case 1:  Add Item
-|  Category | Description |   
-|---|---|  
-| **Participating Actors** | Owner |
-| **Goal** | Add an item to inventory  |
-| **Trigger** | Owner has an item that they would like to trade |
-| **PreCondition** | Owner knows name, quantity, quality, category, shareable status, and comments for an item |
-| **PostCondition**| Item is added to an Owner’s inventory list. |
-| **Flow** | 1. Owner indicates that they would like to add an item <br> 2. System prompts for Name, Quantity, Quality, Category Selection, Shareable status, and Comments <br> 3. Owner will enter details of the item <br> 4. System will save details and add item to Owner’s inventory list  |
-| **Exceptions** | 3. Owner does not fill out mandatory fields <br> 3.1 System prompts again for details <br> 3.2 Owner enters details <br> 3.3 System saves details <br> 4. System is unable to save <br> 4.1Item is not stored, and presents error to owner  | 
-| **Includes**| Browse Inventory |
-| **Extends** | |
-| **Related Artifacts** | |
-##### Test Cases
-1. [MainMenuTest](https://github.com/CMPUT301F15T05/cuddly-quack/blob/master/SwapMyRide/app/src/androidTest/java/ca/ualberta/cs/swapmyride/MainMenuTest.java)
-
-------------------------------------------------End of Sample-----------------------------------------------------
-
-
-
-
-
-
-
-
-Using a similar template d:
 US 01.01.01
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
-##### Use Case 1 : UserAddMood
+##### Use Case 1 : User Adds Mood
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | Livia and Brett | Alright, going to try and go to sleep lol goodnihgt Good night!! I’m gonna start some of this I think
+| **Participating Actors** | User | 
 | **Goal** | Save a new mood history | 
 | **Trigger** | User wants to add mood |
 | **PreCondition** | Needs time and date, emotional state. Could have a trigger and a social situation|
@@ -70,8 +40,8 @@ As a participant, I want the emotional states to include at least: anger, confus
 ##### Test Cases
 US 01.03.01
 As a participant, I want consistent emoticons and colors to depict and distinguish the emotional states in any view.
-##### Use Case 3: EmoticonAndColorForEmotionalState
-|  Category | Description |   
+##### Use Case 3: Emoticon and Color for Emotional State
+|  Category | Description |
 |---|---|  
 | **Participating Actors** | User |
 | **Goal** | Have emoticon and screen color represent current emotional state | Think this goal is correct?
@@ -89,7 +59,7 @@ As a participant, I want to view a given mood event and all its available detail
 ##### Use Case 4: 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** | |
 | **PreCondition** | |
@@ -105,7 +75,7 @@ As a participant, I want to edit the details of a given mood event of mine.
 ##### Use Case 5: 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | |
+| **Participating Actors** | User |
 | **Goal** |  |
 | **Trigger** | |
 | **PreCondition** | |
@@ -121,7 +91,7 @@ As a participant, I want to delete a given mood event of mine.
 ##### Use Case 6: 
 |  Category | Description |   
 |---|---|  
-| **Participating Actors** | boo|
+| **Participating Actors** | User|
 | **Goal** |  |
 | **Trigger** | |
 | **PreCondition** | |
@@ -155,9 +125,9 @@ As a participant, I want to express the reason why for a mood event using a phot
 |  Category | Description |   
 |---|---|  
 | **Participating Actors** | User |
-| **Goal** | Give a short description for their mood |
+| **Goal** | Add picture to  |
 | **Trigger** | |
-| **PreCondition** | Ha|
+| **PreCondition** | Has a picture, has a mood |
 | **PostCondition**| A short explanation is g |
 | **Flow** | |
 | **Exceptions** | | 
@@ -167,48 +137,299 @@ As a participant, I want to express the reason why for a mood event using a phot
 ##### Test Cases
 US 02.03.01
 As a system administrator, I want the storage for each photographic image to be under 65536 bytes.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | System |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 02.04.01
 As a participant, I want to specify the social situation for a mood event to be one of: alone, with one other person, with two to several people, or with a crowd.
-
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 Profile
 US 03.01.01
 As a user, I want a profile with a unique username.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** | Ensure I have a unique username |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 
 Mood History
 US 04.01.01
 As a participant, I want to view as a list my mood history, sorted by date and time, in reverse chronological order (most recent coming first).
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 04.02.01
 As a participant, I want to filter my mood history list to show only mood events that occurred in the most recent week.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 04.03.01
-As a participant, I want to filter my mood history list to show only mood events with a particular emotional state.
+As a participant, I want to filter my mood history list to show only mood events with a particular emotional state. 
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User |
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 04.04.01
 As a participant, I want to filter my mood history list to show only mood events whose reason why text contains a given word.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 
 Mood Following and Sharing
 US 05.01.01
 As a participant, I want to ask another participant to follow their most recent mood event.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 05.02.01
 As a participant, I want to grant another participant permission to follow my most recent mood event.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 05.03.01
 As a participant, I want to view as a list the most recent mood events of the participants I am granted to follow, sorted by date and time, in reverse chronological order (most recent coming first).
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 05.04.01
 As a participant, I want to filter my mood following list to show only mood events that occurred in the most recent week.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 05.05.01
 As a participant, I want to filter my mood following list to show only mood events with a particular emotional state.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 05.06.01
 As a participant, I want to filter my mood following list to show only mood events whose reason why text contains a given word.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 
 Geolocation and Maps
 US 06.01.01
 As a participant, I want to optionally attach my current location to a mood event.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 06.02.01
 As a participant, I want to see a map of the mood events (showing their emotional states) from my filtered mood history list (that have locations).
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 US 06.03.01
 As a participant, I want to see a map of the mood events (showing their emotional states and the username) from my filtered mood following list (that have locations).
 US 06.04.01
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 As a participant, I want to see a map of the most recent mood event of every participant (showing their emotional states) if the event has a location and is within 5 km of my current location.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 
 Offline Behavior
 US 07.01.01
 As a participant, I want to add, edit, or delete a mood event while offline, and have any of these changes synchronized once I get connectivity.
+##### Use Case 6: 
+|  Category | Description |   
+|---|---|  
+| **Participating Actors** | User|
+| **Goal** |  |
+| **Trigger** | |
+| **PreCondition** | |
+| **PostCondition**| |
+| **Flow** | |
+| **Exceptions** | | 
+| **Includes**| |
+| **Extends** | |
+| **Related Artifacts** | |
+##### Test Cases
 
