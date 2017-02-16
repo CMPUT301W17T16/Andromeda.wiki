@@ -16,8 +16,14 @@ As a participant, I want to add a mood event to my mood history, each event with
 | **Trigger** | User wants to add mood |
 | **PreCondition** | Needs time and date, emotional state. Could have a trigger and a social situation|
 | **PostCondition**| A new mood is added to the mood history |
-| **Flow** |  |
-| **Exceptions** | | 
+| **Flow 1** | System Prompts User to enter Mood Information |
+| **2** | User enters Time, Emotional State, Trigger (Optional), Situation (Optional) |
+| **3** | System Creates the mood and displays its information to the user |
+| **Exceptions** | |
+| **1** | There is no date |
+| **1.1** | System uses the current date |
+| **2** | There is no Emotional State |
+| **2.1** | System does note save, prompts user to enter a state |
 | **Includes**| |
 | **Extends** | |
 | **Related Artifacts** | |
