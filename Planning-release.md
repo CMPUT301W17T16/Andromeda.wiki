@@ -1,8 +1,8 @@
 ##Plan the major use cases and user stories that need to be done for project part 4, and what will be deferred until later for project part 5. This plan will likely evolve and should be maintained up-to-date in your team wiki. This will be used to help track progress on completing the requirements.
 
-**When the use test cases are done we will add the numbers. **
+**When the use test cases are done we will add the numbers.**
 
-### **For project 4: **
+###**For project 4:**
 US 01.01.01
 As a participant, I want to add a mood event to my mood history, each event with the current date and time, a required emotional state, optional trigger, and optional social situation.
 
@@ -36,7 +36,7 @@ As a participant, I want to filter my mood history / mood following list to show
 US 04.04.01 / US 05.06.01
 As a participant, I want to filter my mood history / mood following list to show only mood events whose reason why text contains a given word.
 
-### **For Project 5: **
+###**For Project 5:**
 US 02.02.01
 As a participant, I want to express the reason why for a mood event using a photograph.
 
