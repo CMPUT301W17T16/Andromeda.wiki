@@ -5,3 +5,6 @@
 * **Emotional State:** More concise description of what the user is feeling
 
 ###Information Sources:
+
+
+###Open Source License:
