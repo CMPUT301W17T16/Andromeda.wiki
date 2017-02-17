@@ -1,7 +1,8 @@
-Welcome to the Andromeda wiki!
+# Welcome to the Andromeda wiki!
 
-Table of Content:
-    1. Requirements Specification
-    2. User Interface Mockup and Storyboard
-    3. Release Planning
-    4. Glossary and Information Sources
+## Table of Content:
+>### 1. Requirements Specification
+>### 2. User Interface Mockup and Storyboard
+>### 3. Release Planning
+>### 4. Glossary and Information Sources
+
