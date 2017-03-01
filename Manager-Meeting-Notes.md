@@ -6,7 +6,8 @@ Step 3/4 require step 1 (use cases) to be finished.
 We can edit our user cases on google doc's.
 
 
-- Metting 2 Feb 28, 2017
+-Metting 2 Feb 28, 2017
+
 Attendance: Jeff, Bowen, Brett, Livia
 Focus on: Notification, MainPage, LoginActivity, ViewMood, UserInfo. Leave the others for project 5
 For classes: User, UserMode1, ElasticSearch and Mood and need both controllers.
@@ -18,9 +19,9 @@ Colour coding helps identify what goes where and what each object is
 In the UML class diagram we should specify what kind of relationships they have with each other (one to one)
 In the MoodController - "How does it relate to the mood? How many moods will it have" include the properties.
 MVC - Model view controller; 
- - A model is the thing you are storing data in. (Mood), a view is something you see (ViewMood)
- - Everybody that looked at the Mood will be notified to reupdate themselves through ViewMood
- - All of the observers of Mood need to be notified when Mood changes. That's the concept of MVC
+A model is the thing you are storing data in. (Mood), a view is something you see (ViewMood)
+Everybody that looked at the Mood will be notified to reupdate themselves through ViewMood
+All of the observers of Mood need to be notified when Mood changes. That's the concept of MVC
 Observers (Mood) and Observable (ViewMood)
 Try to meet outside of class
 Prototype should be functioning, try the bigger things early.
