@@ -29,7 +29,7 @@ Have to meet the user stories, the use cases help you understand what they user 
 Suggested order: Make the UI screens (login, mainpage) try to make them pretty
 Wow factor from another group: stats on moods, think about it sooner than later, you can draw a circle on the map (kind of like over lapping venn diagram, like all of your anger moods are in a certain range), maybe an inbox that you can message other people. 
 Remove the password, it's not necessary. If we ever decide to use passwords, DO NOT use your own library.
-**Any updates that we do (removing the password) we have to update the user interface and story board. **
+Any updates that we do (removing the password) we have to update the user interface and story board. 
 If the use cases are ambiguous ask for clarification. 
 
 ###**YOU MUST DEMO FOR THE CLASS**`
