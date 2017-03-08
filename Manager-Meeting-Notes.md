@@ -46,4 +46,22 @@ Attendance: Jeff, Bowen, Brett, Livia, Steen
 * WOW factor: either a chat or function to comment on someone's mood **It does need to be in the release planning** we can also have multiple WOW factors but it has to be up to par with other groups. 
  
 
+Things to do before we meet on Sunday:
+* Address the feedback from project 2 and project 3
+* Update the UML (Individually)
+* Update the storyboard (Bowen)
+> Addressing Feedback: G(-0.5)
+> - I'll try to make it more clear when I'm giving you a suggestion and when you are required to make a change from >now on
+> 
+> OOAD: E(3)
+> - I have no other comments other than keep your documents up to date as they may need to change in the future
+> 
+> Unit Testing: S(0)
+> - I had to fix one of your tests, it wasn't running because it couldn't resolve the variable to anything (moodTest testGetters)
+> - Pleas fix all of the following for next time:
+>  + testEmotion() doesn't seem to be testing anything to me, you set an emotion and then check if the colors are the same. Don't get me wrong, its ok that it's failing but in the future will setting an emotion also set the color?
+>   + the MoodControllerTest is failing for a bad reason, "java.lang.IndexOutOfBoundsException". If you're trying to get that exception then you should try-catch it, how ever you test shouldn't fail because of it.
+>   + NotificatoinsTest testGetters, what is it testing? There atleast needs to be an assert statement.
+> - All and all, you simply need more tests to get coverage of the functionality
+
 
