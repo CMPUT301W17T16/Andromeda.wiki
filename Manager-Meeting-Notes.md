@@ -39,6 +39,11 @@ Attendance: Jeff, Bowen, Brett, Livia
 -Meeting 3 March 7, 2017
 Attendance: Jeff, Bowen, Brett, Livia, Steen
 * Half way prototype: Half the use **cases** are done
-* 
+* We should lock down master and do pull requests on them, so we don't have merge conflicts?
+* Be aware of which pull request we do, there are different strategies and it may not be what we want
+* You can read up on ShawOne? collisions if you have the time to do so.
+* We can change the use cases if we feel that it's not reasonable to finish it in the time
+* WOW factor: either a chat or function to comment on someone's mood **It does need to be in the release planning** we can also have multiple WOW factors but it has to be up to par with other groups. 
+ 
 
 
