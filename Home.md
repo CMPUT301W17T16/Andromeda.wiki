@@ -2,7 +2,7 @@ Welcome to the Andromeda wiki!
 ## About Andromeda
 University of Alberta CMPUT 301 Project
 
-## Poject 2:
+## Project 2:
 >### 1. [Requirements Specification](https://github.com/CMPUT301W17T16/Andromeda/wiki/1.-Requirements-Specification)
 >### 2. [User Interface Mockup and Storyboard](https://github.com/CMPUT301W17T16/Andromeda/wiki/2.-User-Interface-Mockup-and-Storyboard)
 >### 3. [Release Planning](https://github.com/CMPUT301W17T16/Andromeda/wiki/3.-Release-Planning)
