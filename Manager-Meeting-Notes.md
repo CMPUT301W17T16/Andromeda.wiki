@@ -1,7 +1,7 @@
 -Meeting 1 Feb 14, 2017
-*Recommend using draw.io from google drives to edit/make the storyboard. It's good because multiple people can edit it at the same time.
-*Step 3/4 require step 1 (use cases) to be finished.
-*We can edit our user cases on google doc's.
+* Recommend using draw.io from google drives to edit/make the storyboard. It's good because multiple people can edit it at the same time.
+* Step 3/4 require step 1 (use cases) to be finished.
+* We can edit our user cases on google doc's.
 
 -Meeting 2 Feb 28, 2017
 
@@ -34,6 +34,7 @@ Attendance: Jeff, Bowen, Brett, Livia
 
 
 -Meeting 3 March 7, 2017
+
 Attendance: Jeff, Bowen, Brett, Livia, Steen
 * Half way prototype: Half the use **cases** are done
 * We should lock down master and do pull requests on them, so we don't have merge conflicts?
