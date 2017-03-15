@@ -54,3 +54,28 @@ Things to do before we meet on Sunday:
 * Check off the use cases. 
 
 
+-Meeting 4 March 14, 2017
+
+Attendance: Bowen, Brett, Livia, Steen
+
+* Next time you demo populate the app with data
+* Add use case for our WOW factor: Comments
+* For filter you might not be able to filter locally. If you use ES and the user is offline you have to let the user know why they can't filter. 
+
+Parts that we want to work on for project 5:
+* Steen: ElasticSearch, Offline, filters
+  * US 07.01.01, US 04.04.01 / US 05.06.01, US 04.03.01 / US 05.05.01, US 04.02.01 / US 05.04.01
+* Brett: Notifications
+  * US 05.01.01 / US 05.02.01
+* Bowen: Maps
+  * US 06.02.01, US 06.03.01, US 06.04.01
+* Livia: Picture, emotion/color
+  *  US 01.03.01, US 02.02.01, US 02.03.01
+* Jeff: Comments? 
+
+Things to do:
+* Do the feedback
+* Update UML
+* Change the appearance of the app
+* Cite all of the websites that you use
+
