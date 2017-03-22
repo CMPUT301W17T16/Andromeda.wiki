@@ -79,3 +79,12 @@ Things to do:
 * Change the appearance of the app
 * Cite all of the websites that you use
 
+-Meeting 4 March 14, 2017
+Attendance: Brett, Livia, Steen, Jeff
+
+* UserTest needs to be addressed
+* Unit test needs more variety, still lacking.
+* OSM is easier than google maps (Was demoed in lab 8)
+* 
+
+
