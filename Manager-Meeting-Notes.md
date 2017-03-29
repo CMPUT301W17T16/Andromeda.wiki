@@ -79,7 +79,7 @@ Things to do:
 * Change the appearance of the app
 * Cite all of the websites that you use
 
--Meeting 4 March 14, 2017
+-Meeting 4 March 21, 2017
 Attendance: Brett, Livia, Steen, Jeff
 
 * UserTest needs to be addressed
@@ -87,4 +87,21 @@ Attendance: Brett, Livia, Steen, Jeff
 * OSM is easier than google maps (Was demoed in lab 8)
 * 
 
+-Meeting 5 March 28, 2017
+Attendance: Brett, Livia, Bowen, Jeff
 
+* Need documentation up to date and a video demo
+* Look at both project part 5 and the marking rubric 
+* Make the WOW factor impressive; if two groups both have comments people are going to compare
+* Change the color of the comment if a certain keyword is used. 
+* Don't make your app look awful; spend time making it look decent
+* **All of us have to attend**
+* 10 minutes to do the demo and some time for question.
+* * Show off all the features and have all of the data; populated into the app
+* * Have to be aware that it can go quickly; announce what you are going to do then do it
+* * Repeating what you are doing helps fill the quiet classroom, practice/time doing your demo.
+* * Doing the presentation on the projector, make sure we have the appropriate cords
+* Video demo must be separate
+* * Kinda like a kickstarter; pitch your idea
+* * Talk - there should be audio
+* * 5 minutes
