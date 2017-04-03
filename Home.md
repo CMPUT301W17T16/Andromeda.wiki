@@ -10,3 +10,5 @@ University of Alberta CMPUT 301 Project
 
 ## Project Part 3
 1. [[Object Orientated Analysis and Design|Object-Orientated-Analysis-and-Design]]
+
+## Watch the video!
